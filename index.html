@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="card__top">
+        <div class="badge">For my favorite person, my beautiful wife, the LOML, my wife Arfaaaaaa</div>
+        <h1>Baby, will you be my Valentine?</h1>
+        <p class="subtitle">
+          Baby, being with you just feels right. Let’s keep it sweet, easy,
+          and full of laughs.
+        </p>
+      </div>
+
+      <div class="card__mid">
+        <div class="polaroid">
+          <div class="polaroid__frame">
+            <div class="polaroid__photo">
+              <img src="image.jpeg" alt="Us together" />
+            </div>
+          </div>
+          <div class="polaroid__note">You + Me</div>
+        </div>
+
+        <div class="details">
+          <div class="detail">
+            <span class="label">Plan</span>
+            <span class="value">A cozy date + your favorite treats, baby</span>
+          </div>
+          <div class="detail">
+            <span class="label">Location</span>
+            <span class="value">Wherever you want, as long as we are together</span>
+          </div>
+          <div class="detail">
+            <span class="label">Dress code</span>
+            <span class="value">Your smile is the only requirement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card__actions">
+        <button class="btn btn--yes" id="yesBtn">Yes, absolutely</button>
+        <button class="btn btn--maybe" id="maybeBtn">Let me think</button>
+      </div>
+
+      <div class="card__footer" id="message" aria-live="polite"></div>
+    </section>
+
+    <div class="floating-hearts" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
